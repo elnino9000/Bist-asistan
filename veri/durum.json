@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-02 10:00",
+ "guncelleme": "2026-12-02 10:10",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 11140.6,
+  "endeks": 11166.1,
   "sma50": 11714.2,
-  "gunluk_degisim": 0.0,
+  "gunluk_degisim": 0.23,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 159.07,
-   "toplam": 99800.62,
-   "kar": -199.38,
-   "kar_yuzde": -0.2,
+   "toplam": 99874.87,
+   "kar": -125.13,
+   "kar_yuzde": -0.13,
    "islem_sayisi": 0,
    "kazanma_orani": null,
    "acik": [
@@ -57,24 +57,24 @@
      "sembol": "HTTBT",
      "adet": 740,
      "giris": 26.99,
-     "fiyat": 26.96,
-     "kar_yuzde": -0.1,
+     "fiyat": 27.08,
+     "kar_yuzde": 0.34,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "DOHOL",
      "adet": 1283,
      "giris": 15.57,
-     "fiyat": 15.55,
-     "kar_yuzde": -0.1,
+     "fiyat": 15.5,
+     "kar_yuzde": -0.42,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "MAVI",
      "adet": 620,
      "giris": 32.19,
-     "fiyat": 32.16,
-     "kar_yuzde": -0.1,
+     "fiyat": 32.24,
+     "kar_yuzde": 0.15,
      "zaman": "2026-12-02 10:00"
     }
    ],
@@ -108,8 +108,8 @@
   },
   {
    "sembol": "DOHOL",
-   "fiyat": 15.55,
-   "gunluk_degisim": 5.5,
+   "fiyat": 15.5,
+   "gunluk_degisim": 5.16,
    "rsi": 27.4,
    "hacim_orani": 1.14,
    "uyan": [
@@ -118,8 +118,8 @@
   },
   {
    "sembol": "NTHOL",
-   "fiyat": 33.02,
-   "gunluk_degisim": 5.23,
+   "fiyat": 32.78,
+   "gunluk_degisim": 4.46,
    "rsi": 30.0,
    "hacim_orani": 0.77,
    "uyan": [
@@ -127,13 +127,13 @@
    ]
   },
   {
-   "sembol": "TAVHL",
-   "fiyat": 298.25,
-   "gunluk_degisim": 4.1,
-   "rsi": 51.1,
-   "hacim_orani": 1.14,
+   "sembol": "MAVI",
+   "fiyat": 32.24,
+   "gunluk_degisim": 4.0,
+   "rsi": 27.5,
+   "hacim_orani": 0.88,
    "uyan": [
-    "trend"
+    "geri_donus"
    ]
   },
   {
@@ -147,29 +147,9 @@
    ]
   },
   {
-   "sembol": "MAVI",
-   "fiyat": 32.16,
-   "gunluk_degisim": 3.74,
-   "rsi": 27.5,
-   "hacim_orani": 0.88,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
-   "sembol": "SAHOL",
-   "fiyat": 77.95,
-   "gunluk_degisim": 3.66,
-   "rsi": 31.2,
-   "hacim_orani": 4.4,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
    "sembol": "VAKKO",
-   "fiyat": 45.92,
-   "gunluk_degisim": 3.42,
+   "fiyat": 46.0,
+   "gunluk_degisim": 3.6,
    "rsi": 30.4,
    "hacim_orani": 0.65,
    "uyan": [
@@ -178,10 +158,40 @@
   },
   {
    "sembol": "KFEIN",
-   "fiyat": 4.62,
-   "gunluk_degisim": 2.9,
+   "fiyat": 4.65,
+   "gunluk_degisim": 3.56,
    "rsi": 30.3,
    "hacim_orani": 1.06,
+   "uyan": [
+    "geri_donus"
+   ]
+  },
+  {
+   "sembol": "TAVHL",
+   "fiyat": 296.25,
+   "gunluk_degisim": 3.4,
+   "rsi": 51.1,
+   "hacim_orani": 1.14,
+   "uyan": [
+    "trend"
+   ]
+  },
+  {
+   "sembol": "SAHOL",
+   "fiyat": 77.55,
+   "gunluk_degisim": 3.13,
+   "rsi": 31.2,
+   "hacim_orani": 4.4,
+   "uyan": [
+    "geri_donus"
+   ]
+  },
+  {
+   "sembol": "HTTBT",
+   "fiyat": 27.08,
+   "gunluk_degisim": 2.97,
+   "rsi": 25.2,
+   "hacim_orani": 2.29,
    "uyan": [
     "geri_donus"
    ]
@@ -192,16 +202,6 @@
    "gunluk_degisim": 2.67,
    "rsi": 29.7,
    "hacim_orani": 1.59,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
-   "sembol": "HTTBT",
-   "fiyat": 26.96,
-   "gunluk_degisim": 2.51,
-   "rsi": 25.2,
-   "hacim_orani": 2.29,
    "uyan": [
     "geri_donus"
    ]
@@ -218,8 +218,8 @@
   },
   {
    "sembol": "HLGYO",
-   "fiyat": 3.33,
-   "gunluk_degisim": 2.15,
+   "fiyat": 3.34,
+   "gunluk_degisim": 2.45,
    "rsi": 30.2,
    "hacim_orani": 0.69,
    "uyan": [
@@ -228,8 +228,8 @@
   },
   {
    "sembol": "OZKGY",
-   "fiyat": 11.08,
-   "gunluk_degisim": 1.47,
+   "fiyat": 11.15,
+   "gunluk_degisim": 2.11,
    "rsi": 31.1,
    "hacim_orani": 0.59,
    "uyan": [
@@ -238,8 +238,8 @@
   },
   {
    "sembol": "THYAO",
-   "fiyat": 319.25,
-   "gunluk_degisim": 1.19,
+   "fiyat": 319.0,
+   "gunluk_degisim": 1.11,
    "rsi": 58.7,
    "hacim_orani": 0.83,
    "uyan": [
@@ -258,8 +258,8 @@
   },
   {
    "sembol": "PGSUS",
-   "fiyat": 151.4,
-   "gunluk_degisim": 0.13,
+   "fiyat": 151.5,
+   "gunluk_degisim": 0.2,
    "rsi": 55.8,
    "hacim_orani": 0.96,
    "uyan": [
