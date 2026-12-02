@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-02 17:35",
+ "guncelleme": "2026-12-02 17:46",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 11082.3,
+  "endeks": 11074.7,
   "sma50": 11714.2,
-  "gunluk_degisim": -0.52,
+  "gunluk_degisim": -0.59,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 159.07,
-   "toplam": 98214.43,
-   "kar": -1785.57,
-   "kar_yuzde": -1.79,
+   "toplam": 98153.53,
+   "kar": -1846.47,
+   "kar_yuzde": -1.85,
    "islem_sayisi": 0,
    "kazanma_orani": null,
    "acik": [
@@ -41,16 +41,16 @@
      "sembol": "TTRAK",
      "adet": 63,
      "giris": 315.31,
-     "fiyat": 310.75,
-     "kar_yuzde": -1.45,
+     "fiyat": 310.0,
+     "kar_yuzde": -1.69,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "GOZDE",
      "adet": 1365,
      "giris": 14.63,
-     "fiyat": 14.4,
-     "kar_yuzde": -1.6,
+     "fiyat": 14.39,
+     "kar_yuzde": -1.67,
      "zaman": "2026-12-02 10:00"
     },
     {
@@ -98,8 +98,8 @@
  "tarama": [
   {
    "sembol": "TAVHL",
-   "fiyat": 303.25,
-   "gunluk_degisim": 1.68,
+   "fiyat": 302.5,
+   "gunluk_degisim": 1.42,
    "rsi": 59.6,
    "hacim_orani": 0.73,
    "uyan": [
@@ -108,8 +108,8 @@
   },
   {
    "sembol": "AKBNK",
-   "fiyat": 60.45,
-   "gunluk_degisim": 1.43,
+   "fiyat": 60.4,
+   "gunluk_degisim": 1.34,
    "rsi": 29.3,
    "hacim_orani": 1.16,
    "uyan": [
@@ -118,8 +118,8 @@
   },
   {
    "sembol": "THYAO",
-   "fiyat": 315.75,
-   "gunluk_degisim": -1.1,
+   "fiyat": 315.5,
+   "gunluk_degisim": -1.17,
    "rsi": 61.3,
    "hacim_orani": 0.8,
    "uyan": [
