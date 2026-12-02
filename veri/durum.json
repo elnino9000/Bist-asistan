@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-02 11:27",
+ "guncelleme": "2026-12-02 11:38",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 11139.3,
+  "endeks": 11145.5,
   "sma50": 11714.2,
-  "gunluk_degisim": -0.01,
+  "gunluk_degisim": 0.04,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 159.07,
-   "toplam": 99076.99,
-   "kar": -923.01,
-   "kar_yuzde": -0.92,
+   "toplam": 99297.56,
+   "kar": -702.44,
+   "kar_yuzde": -0.7,
    "islem_sayisi": 0,
    "kazanma_orani": null,
    "acik": [
@@ -41,40 +41,40 @@
      "sembol": "TTRAK",
      "adet": 63,
      "giris": 315.31,
-     "fiyat": 312.75,
-     "kar_yuzde": -0.81,
+     "fiyat": 313.0,
+     "kar_yuzde": -0.73,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "GOZDE",
      "adet": 1365,
      "giris": 14.63,
-     "fiyat": 14.56,
-     "kar_yuzde": -0.51,
+     "fiyat": 14.54,
+     "kar_yuzde": -0.65,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "HTTBT",
      "adet": 740,
      "giris": 26.99,
-     "fiyat": 27.02,
-     "kar_yuzde": 0.12,
+     "fiyat": 27.08,
+     "kar_yuzde": 0.34,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "DOHOL",
      "adet": 1283,
      "giris": 15.57,
-     "fiyat": 15.29,
-     "kar_yuzde": -1.77,
+     "fiyat": 15.33,
+     "kar_yuzde": -1.51,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "MAVI",
      "adet": 620,
      "giris": 32.19,
-     "fiyat": 31.82,
-     "kar_yuzde": -1.16,
+     "fiyat": 32.04,
+     "kar_yuzde": -0.47,
      "zaman": "2026-12-02 10:00"
     }
    ],
@@ -97,161 +97,51 @@
  ],
  "tarama": [
   {
-   "sembol": "KFEIN",
-   "fiyat": 4.82,
-   "gunluk_degisim": 7.35,
-   "rsi": 30.3,
-   "hacim_orani": 1.06,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
-   "sembol": "NTHOL",
-   "fiyat": 32.58,
-   "gunluk_degisim": 3.82,
-   "rsi": 30.0,
-   "hacim_orani": 0.77,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
-   "sembol": "DOHOL",
-   "fiyat": 15.29,
-   "gunluk_degisim": 3.73,
-   "rsi": 27.4,
-   "hacim_orani": 1.14,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
-   "sembol": "SAHOL",
-   "fiyat": 77.95,
-   "gunluk_degisim": 3.66,
-   "rsi": 31.2,
-   "hacim_orani": 4.4,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
-   "sembol": "GOZDE",
-   "fiyat": 14.56,
-   "gunluk_degisim": 3.48,
-   "rsi": 24.5,
-   "hacim_orani": 0.45,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
-   "sembol": "TAVHL",
-   "fiyat": 296.0,
-   "gunluk_degisim": 3.32,
-   "rsi": 51.1,
-   "hacim_orani": 1.14,
-   "uyan": [
-    "trend"
-   ]
-  },
-  {
    "sembol": "HTTBT",
-   "fiyat": 27.02,
-   "gunluk_degisim": 2.74,
-   "rsi": 25.2,
-   "hacim_orani": 2.29,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
-   "sembol": "MAVI",
-   "fiyat": 31.82,
-   "gunluk_degisim": 2.65,
-   "rsi": 27.5,
-   "hacim_orani": 0.88,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
-   "sembol": "AKFGY",
-   "fiyat": 2.05,
-   "gunluk_degisim": 2.5,
-   "rsi": 31.4,
-   "hacim_orani": 0.79,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
-   "sembol": "VAKKO",
-   "fiyat": 45.48,
-   "gunluk_degisim": 2.43,
-   "rsi": 30.4,
-   "hacim_orani": 0.65,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
-   "sembol": "RYGYO",
-   "fiyat": 42.12,
-   "gunluk_degisim": 2.38,
-   "rsi": 29.7,
-   "hacim_orani": 1.59,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
-   "sembol": "HLGYO",
-   "fiyat": 3.3,
-   "gunluk_degisim": 1.23,
-   "rsi": 30.2,
-   "hacim_orani": 0.69,
+   "fiyat": 27.08,
+   "gunluk_degisim": 0.45,
+   "rsi": 31.8,
+   "hacim_orani": 1.47,
    "uyan": [
     "geri_donus"
    ]
   },
   {
    "sembol": "THYAO",
-   "fiyat": 318.75,
-   "gunluk_degisim": 1.03,
-   "rsi": 58.7,
-   "hacim_orani": 0.83,
+   "fiyat": 319.0,
+   "gunluk_degisim": -0.08,
+   "rsi": 61.3,
+   "hacim_orani": 0.8,
    "uyan": [
     "trend"
    ]
   },
   {
-   "sembol": "OZKGY",
-   "fiyat": 11.01,
-   "gunluk_degisim": 0.82,
-   "rsi": 31.1,
-   "hacim_orani": 0.59,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
    "sembol": "AKBNK",
    "fiyat": 59.4,
-   "gunluk_degisim": -0.08,
-   "rsi": 28.6,
-   "hacim_orani": 1.11,
+   "gunluk_degisim": -0.34,
+   "rsi": 29.3,
+   "hacim_orani": 1.16,
    "uyan": [
     "geri_donus"
    ]
   },
   {
-   "sembol": "PGSUS",
-   "fiyat": 150.9,
-   "gunluk_degisim": -0.2,
-   "rsi": 55.8,
-   "hacim_orani": 0.96,
+   "sembol": "TAVHL",
+   "fiyat": 296.75,
+   "gunluk_degisim": -0.5,
+   "rsi": 59.6,
+   "hacim_orani": 0.73,
+   "uyan": [
+    "trend"
+   ]
+  },
+  {
+   "sembol": "AKSA",
+   "fiyat": 10.8,
+   "gunluk_degisim": -1.19,
+   "rsi": 53.2,
+   "hacim_orani": 0.81,
    "uyan": [
     "trend"
    ]
