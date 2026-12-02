@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-02 09:49",
- "seans_acik": false,
+ "guncelleme": "2026-12-02 10:00",
+ "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
@@ -30,13 +30,54 @@
    "aciklama": "Asiri dusen hissede tepki yukselisi arar: RSI cok dusuk, uzun trend bozulmamis.",
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
-   "nakit": 100000.0,
-   "toplam": 100000.0,
-   "kar": 0.0,
-   "kar_yuzde": 0.0,
+   "nakit": 159.07,
+   "toplam": 99800.62,
+   "kar": -199.38,
+   "kar_yuzde": -0.2,
    "islem_sayisi": 0,
    "kazanma_orani": null,
-   "acik": [],
+   "acik": [
+    {
+     "sembol": "TTRAK",
+     "adet": 63,
+     "giris": 315.31,
+     "fiyat": 315.0,
+     "kar_yuzde": -0.1,
+     "zaman": "2026-12-02 10:00"
+    },
+    {
+     "sembol": "GOZDE",
+     "adet": 1365,
+     "giris": 14.63,
+     "fiyat": 14.62,
+     "kar_yuzde": -0.1,
+     "zaman": "2026-12-02 10:00"
+    },
+    {
+     "sembol": "HTTBT",
+     "adet": 740,
+     "giris": 26.99,
+     "fiyat": 26.96,
+     "kar_yuzde": -0.1,
+     "zaman": "2026-12-02 10:00"
+    },
+    {
+     "sembol": "DOHOL",
+     "adet": 1283,
+     "giris": 15.57,
+     "fiyat": 15.55,
+     "kar_yuzde": -0.1,
+     "zaman": "2026-12-02 10:00"
+    },
+    {
+     "sembol": "MAVI",
+     "adet": 620,
+     "giris": 32.19,
+     "fiyat": 32.16,
+     "kar_yuzde": -0.1,
+     "zaman": "2026-12-02 10:00"
+    }
+   ],
    "son_islemler": []
   },
   {
