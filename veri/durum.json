@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-02 15:13",
+ "guncelleme": "2026-12-02 15:24",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 11125.6,
+  "endeks": 11118.4,
   "sma50": 11714.2,
-  "gunluk_degisim": -0.13,
+  "gunluk_degisim": -0.2,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 159.07,
-   "toplam": 98996.31,
-   "kar": -1003.69,
-   "kar_yuzde": -1.0,
+   "toplam": 99042.71,
+   "kar": -957.29,
+   "kar_yuzde": -0.96,
    "islem_sayisi": 0,
    "kazanma_orani": null,
    "acik": [
@@ -41,16 +41,16 @@
      "sembol": "TTRAK",
      "adet": 63,
      "giris": 315.31,
-     "fiyat": 311.75,
-     "kar_yuzde": -1.13,
+     "fiyat": 312.25,
+     "kar_yuzde": -0.97,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "GOZDE",
      "adet": 1365,
      "giris": 14.63,
-     "fiyat": 14.52,
-     "kar_yuzde": -0.78,
+     "fiyat": 14.54,
+     "kar_yuzde": -0.65,
      "zaman": "2026-12-02 10:00"
     },
     {
@@ -73,8 +73,8 @@
      "sembol": "MAVI",
      "adet": 620,
      "giris": 32.19,
-     "fiyat": 31.94,
-     "kar_yuzde": -0.78,
+     "fiyat": 31.92,
+     "kar_yuzde": -0.85,
      "zaman": "2026-12-02 10:00"
     }
    ],
@@ -128,8 +128,8 @@
   },
   {
    "sembol": "THYAO",
-   "fiyat": 317.5,
-   "gunluk_degisim": -0.55,
+   "fiyat": 317.25,
+   "gunluk_degisim": -0.63,
    "rsi": 61.3,
    "hacim_orani": 0.8,
    "uyan": [
@@ -138,8 +138,8 @@
   },
   {
    "sembol": "AKSA",
-   "fiyat": 10.78,
-   "gunluk_degisim": -1.37,
+   "fiyat": 10.8,
+   "gunluk_degisim": -1.19,
    "rsi": 53.2,
    "hacim_orani": 0.81,
    "uyan": [
