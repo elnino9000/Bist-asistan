@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-02 14:30",
+ "guncelleme": "2026-12-02 14:41",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 11110.7,
+  "endeks": 11116.3,
   "sma50": 11714.2,
-  "gunluk_degisim": -0.27,
+  "gunluk_degisim": -0.22,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 159.07,
-   "toplam": 98943.58,
-   "kar": -1056.42,
-   "kar_yuzde": -1.06,
+   "toplam": 98931.61,
+   "kar": -1068.39,
+   "kar_yuzde": -1.07,
    "islem_sayisi": 0,
    "kazanma_orani": null,
    "acik": [
@@ -65,16 +65,16 @@
      "sembol": "DOHOL",
      "adet": 1283,
      "giris": 15.57,
-     "fiyat": 15.32,
-     "kar_yuzde": -1.58,
+     "fiyat": 15.33,
+     "kar_yuzde": -1.51,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "MAVI",
      "adet": 620,
      "giris": 32.19,
-     "fiyat": 31.92,
-     "kar_yuzde": -0.85,
+     "fiyat": 31.88,
+     "kar_yuzde": -0.97,
      "zaman": "2026-12-02 10:00"
     }
    ],
@@ -98,8 +98,8 @@
  "tarama": [
   {
    "sembol": "AKBNK",
-   "fiyat": 59.8,
-   "gunluk_degisim": 0.34,
+   "fiyat": 59.9,
+   "gunluk_degisim": 0.5,
    "rsi": 29.3,
    "hacim_orani": 1.16,
    "uyan": [
@@ -128,8 +128,8 @@
   },
   {
    "sembol": "THYAO",
-   "fiyat": 316.75,
-   "gunluk_degisim": -0.78,
+   "fiyat": 317.75,
+   "gunluk_degisim": -0.47,
    "rsi": 61.3,
    "hacim_orani": 0.8,
    "uyan": [
@@ -138,8 +138,8 @@
   },
   {
    "sembol": "AKSA",
-   "fiyat": 10.78,
-   "gunluk_degisim": -1.37,
+   "fiyat": 10.79,
+   "gunluk_degisim": -1.28,
    "rsi": 53.2,
    "hacim_orani": 0.81,
    "uyan": [
