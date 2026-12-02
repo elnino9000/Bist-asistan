@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-02 14:51",
+ "guncelleme": "2026-12-02 15:02",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 11121.9,
+  "endeks": 11128.9,
   "sma50": 11714.2,
-  "gunluk_degisim": -0.17,
+  "gunluk_degisim": -0.1,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 159.07,
-   "toplam": 98855.84,
-   "kar": -1144.16,
-   "kar_yuzde": -1.14,
+   "toplam": 99010.87,
+   "kar": -989.13,
+   "kar_yuzde": -0.99,
    "islem_sayisi": 0,
    "kazanma_orani": null,
    "acik": [
@@ -41,8 +41,8 @@
      "sembol": "TTRAK",
      "adet": 63,
      "giris": 315.31,
-     "fiyat": 311.0,
-     "kar_yuzde": -1.37,
+     "fiyat": 312.0,
+     "kar_yuzde": -1.05,
      "zaman": "2026-12-02 10:00"
     },
     {
@@ -57,24 +57,24 @@
      "sembol": "HTTBT",
      "adet": 740,
      "giris": 26.99,
-     "fiyat": 26.84,
-     "kar_yuzde": -0.54,
+     "fiyat": 26.88,
+     "kar_yuzde": -0.4,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "DOHOL",
      "adet": 1283,
      "giris": 15.57,
-     "fiyat": 15.29,
-     "kar_yuzde": -1.77,
+     "fiyat": 15.3,
+     "kar_yuzde": -1.71,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "MAVI",
      "adet": 620,
      "giris": 32.19,
-     "fiyat": 31.9,
-     "kar_yuzde": -0.91,
+     "fiyat": 31.98,
+     "kar_yuzde": -0.66,
      "zaman": "2026-12-02 10:00"
     }
    ],
@@ -98,8 +98,8 @@
  "tarama": [
   {
    "sembol": "AKBNK",
-   "fiyat": 60.0,
-   "gunluk_degisim": 0.67,
+   "fiyat": 59.9,
+   "gunluk_degisim": 0.5,
    "rsi": 29.3,
    "hacim_orani": 1.16,
    "uyan": [
@@ -108,8 +108,8 @@
   },
   {
    "sembol": "TAVHL",
-   "fiyat": 299.25,
-   "gunluk_degisim": 0.34,
+   "fiyat": 299.5,
+   "gunluk_degisim": 0.42,
    "rsi": 59.6,
    "hacim_orani": 0.73,
    "uyan": [
@@ -118,8 +118,8 @@
   },
   {
    "sembol": "HTTBT",
-   "fiyat": 26.84,
-   "gunluk_degisim": -0.45,
+   "fiyat": 26.88,
+   "gunluk_degisim": -0.3,
    "rsi": 31.8,
    "hacim_orani": 1.47,
    "uyan": [
@@ -138,8 +138,8 @@
   },
   {
    "sembol": "AKSA",
-   "fiyat": 10.79,
-   "gunluk_degisim": -1.28,
+   "fiyat": 10.8,
+   "gunluk_degisim": -1.19,
    "rsi": 53.2,
    "hacim_orani": 0.81,
    "uyan": [
