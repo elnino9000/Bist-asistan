@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-02 16:41",
+ "guncelleme": "2026-12-02 16:51",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 11119.0,
+  "endeks": 11134.1,
   "sma50": 11714.2,
-  "gunluk_degisim": -0.19,
+  "gunluk_degisim": -0.06,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 159.07,
-   "toplam": 98666.14,
-   "kar": -1333.86,
-   "kar_yuzde": -1.33,
+   "toplam": 98814.09,
+   "kar": -1185.91,
+   "kar_yuzde": -1.19,
    "islem_sayisi": 0,
    "kazanma_orani": null,
    "acik": [
@@ -41,40 +41,40 @@
      "sembol": "TTRAK",
      "adet": 63,
      "giris": 315.31,
-     "fiyat": 311.5,
-     "kar_yuzde": -1.21,
+     "fiyat": 311.75,
+     "kar_yuzde": -1.13,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "GOZDE",
      "adet": 1365,
      "giris": 14.63,
-     "fiyat": 14.48,
-     "kar_yuzde": -1.06,
+     "fiyat": 14.49,
+     "kar_yuzde": -0.99,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "HTTBT",
      "adet": 740,
      "giris": 26.99,
-     "fiyat": 26.78,
-     "kar_yuzde": -0.77,
+     "fiyat": 26.82,
+     "kar_yuzde": -0.62,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "DOHOL",
      "adet": 1283,
      "giris": 15.57,
-     "fiyat": 15.39,
-     "kar_yuzde": -1.13,
+     "fiyat": 15.44,
+     "kar_yuzde": -0.81,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "MAVI",
      "adet": 620,
      "giris": 32.19,
-     "fiyat": 31.54,
-     "kar_yuzde": -2.03,
+     "fiyat": 31.58,
+     "kar_yuzde": -1.9,
      "zaman": "2026-12-02 10:00"
     }
    ],
@@ -98,8 +98,8 @@
  "tarama": [
   {
    "sembol": "AKBNK",
-   "fiyat": 60.35,
-   "gunluk_degisim": 1.26,
+   "fiyat": 60.5,
+   "gunluk_degisim": 1.51,
    "rsi": 29.3,
    "hacim_orani": 1.16,
    "uyan": [
@@ -108,8 +108,8 @@
   },
   {
    "sembol": "TAVHL",
-   "fiyat": 300.5,
-   "gunluk_degisim": 0.75,
+   "fiyat": 301.5,
+   "gunluk_degisim": 1.09,
    "rsi": 59.6,
    "hacim_orani": 0.73,
    "uyan": [
@@ -117,23 +117,23 @@
    ]
   },
   {
-   "sembol": "THYAO",
-   "fiyat": 317.75,
-   "gunluk_degisim": -0.47,
-   "rsi": 61.3,
-   "hacim_orani": 0.8,
-   "uyan": [
-    "trend"
-   ]
-  },
-  {
    "sembol": "HTTBT",
-   "fiyat": 26.78,
-   "gunluk_degisim": -0.67,
+   "fiyat": 26.82,
+   "gunluk_degisim": -0.52,
    "rsi": 31.8,
    "hacim_orani": 1.47,
    "uyan": [
     "geri_donus"
+   ]
+  },
+  {
+   "sembol": "THYAO",
+   "fiyat": 317.5,
+   "gunluk_degisim": -0.55,
+   "rsi": 61.3,
+   "hacim_orani": 0.8,
+   "uyan": [
+    "trend"
    ]
   }
  ]
