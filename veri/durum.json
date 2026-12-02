@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-02 16:30",
+ "guncelleme": "2026-12-02 16:41",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 11121.8,
+  "endeks": 11119.0,
   "sma50": 11714.2,
-  "gunluk_degisim": -0.17,
+  "gunluk_degisim": -0.19,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 159.07,
-   "toplam": 98691.54,
-   "kar": -1308.46,
-   "kar_yuzde": -1.31,
+   "toplam": 98666.14,
+   "kar": -1333.86,
+   "kar_yuzde": -1.33,
    "islem_sayisi": 0,
    "kazanma_orani": null,
    "acik": [
@@ -41,24 +41,24 @@
      "sembol": "TTRAK",
      "adet": 63,
      "giris": 315.31,
-     "fiyat": 311.0,
-     "kar_yuzde": -1.37,
+     "fiyat": 311.5,
+     "kar_yuzde": -1.21,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "GOZDE",
      "adet": 1365,
      "giris": 14.63,
-     "fiyat": 14.5,
-     "kar_yuzde": -0.92,
+     "fiyat": 14.48,
+     "kar_yuzde": -1.06,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "HTTBT",
      "adet": 740,
      "giris": 26.99,
-     "fiyat": 26.82,
-     "kar_yuzde": -0.62,
+     "fiyat": 26.78,
+     "kar_yuzde": -0.77,
      "zaman": "2026-12-02 10:00"
     },
     {
@@ -98,8 +98,8 @@
  "tarama": [
   {
    "sembol": "AKBNK",
-   "fiyat": 60.25,
-   "gunluk_degisim": 1.09,
+   "fiyat": 60.35,
+   "gunluk_degisim": 1.26,
    "rsi": 29.3,
    "hacim_orani": 1.16,
    "uyan": [
@@ -108,8 +108,8 @@
   },
   {
    "sembol": "TAVHL",
-   "fiyat": 300.25,
-   "gunluk_degisim": 0.67,
+   "fiyat": 300.5,
+   "gunluk_degisim": 0.75,
    "rsi": 59.6,
    "hacim_orani": 0.73,
    "uyan": [
@@ -117,23 +117,23 @@
    ]
   },
   {
-   "sembol": "HTTBT",
-   "fiyat": 26.82,
-   "gunluk_degisim": -0.52,
-   "rsi": 31.8,
-   "hacim_orani": 1.47,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
    "sembol": "THYAO",
-   "fiyat": 317.25,
-   "gunluk_degisim": -0.63,
+   "fiyat": 317.75,
+   "gunluk_degisim": -0.47,
    "rsi": 61.3,
    "hacim_orani": 0.8,
    "uyan": [
     "trend"
+   ]
+  },
+  {
+   "sembol": "HTTBT",
+   "fiyat": 26.78,
+   "gunluk_degisim": -0.67,
+   "rsi": 31.8,
+   "hacim_orani": 1.47,
+   "uyan": [
+    "geri_donus"
    ]
   }
  ]
