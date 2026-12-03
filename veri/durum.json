@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-03 13:44",
+ "guncelleme": "2026-12-03 13:54",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 11046.5,
+  "endeks": 11046.7,
   "sma50": 11672.3,
   "gunluk_degisim": -0.55,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 159.07,
-   "toplam": 97761.17,
-   "kar": -2238.83,
-   "kar_yuzde": -2.24,
+   "toplam": 97680.45,
+   "kar": -2319.55,
+   "kar_yuzde": -2.32,
    "islem_sayisi": 0,
    "kazanma_orani": null,
    "acik": [
@@ -41,40 +41,40 @@
      "sembol": "TTRAK",
      "adet": 63,
      "giris": 315.31,
-     "fiyat": 304.0,
-     "kar_yuzde": -3.59,
+     "fiyat": 304.5,
+     "kar_yuzde": -3.43,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "GOZDE",
      "adet": 1365,
      "giris": 14.63,
-     "fiyat": 14.32,
-     "kar_yuzde": -2.15,
+     "fiyat": 14.27,
+     "kar_yuzde": -2.49,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "HTTBT",
      "adet": 740,
      "giris": 26.99,
-     "fiyat": 26.92,
-     "kar_yuzde": -0.25,
+     "fiyat": 26.86,
+     "kar_yuzde": -0.47,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "DOHOL",
      "adet": 1283,
      "giris": 15.57,
-     "fiyat": 15.5,
-     "kar_yuzde": -0.42,
+     "fiyat": 15.51,
+     "kar_yuzde": -0.36,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "MAVI",
      "adet": 620,
      "giris": 32.19,
-     "fiyat": 30.8,
-     "kar_yuzde": -4.32,
+     "fiyat": 30.78,
+     "kar_yuzde": -4.39,
      "zaman": "2026-12-02 10:00"
     }
    ],
@@ -98,8 +98,8 @@
  "tarama": [
   {
    "sembol": "HTTBT",
-   "fiyat": 26.92,
-   "gunluk_degisim": 0.98,
+   "fiyat": 26.86,
+   "gunluk_degisim": 0.75,
    "rsi": 30.5,
    "hacim_orani": 0.68,
    "uyan": [
@@ -108,8 +108,8 @@
   },
   {
    "sembol": "THYAO",
-   "fiyat": 319.0,
-   "gunluk_degisim": 0.55,
+   "fiyat": 319.25,
+   "gunluk_degisim": 0.63,
    "rsi": 59.2,
    "hacim_orani": 0.62,
    "uyan": [
@@ -118,8 +118,8 @@
   },
   {
    "sembol": "TAVHL",
-   "fiyat": 302.75,
-   "gunluk_degisim": -0.08,
+   "fiyat": 303.75,
+   "gunluk_degisim": 0.25,
    "rsi": 62.4,
    "hacim_orani": 0.92,
    "uyan": [
