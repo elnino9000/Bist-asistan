@@ -6,7 +6,7 @@
    "islemler": []
   },
   "geri_donus": {
-   "nakit": 159.0672584500353,
+   "nakit": 18932.264469250036,
    "pozisyonlar": {
     "TTRAK": {
      "adet": 63,
@@ -35,16 +35,21 @@
      "tepe": 15.75,
      "zaman": "2026-12-02 10:00",
      "puan": 12.64
-    },
-    "MAVI": {
-     "adet": 620,
-     "giris": 32.192159999999994,
-     "tepe": 32.24,
-     "zaman": "2026-12-02 10:00",
-     "puan": 12.55
     }
    },
-   "islemler": []
+   "islemler": [
+    {
+     "sembol": "MAVI",
+     "adet": 620,
+     "giris": 32.19,
+     "cikis": 30.31,
+     "giris_zaman": "2026-12-02 10:00",
+     "cikis_zaman": "2026-12-03 15:54",
+     "kar": -1185.94,
+     "kar_yuzde": -5.94,
+     "neden": "zarar kes"
+    }
+   ]
   },
   "kirilim": {
    "nakit": 100000.0,
