@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-03 18:04",
+ "guncelleme": "2026-12-03 18:15",
  "seans_acik": false,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 10910.1,
+  "endeks": 10898.4,
   "sma50": 11672.3,
-  "gunluk_degisim": -1.78,
+  "gunluk_degisim": -1.88,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 18932.26,
-   "toplam": 96535.22,
-   "kar": -3464.78,
-   "kar_yuzde": -3.46,
+   "toplam": 96566.04,
+   "kar": -3433.96,
+   "kar_yuzde": -3.43,
    "islem_sayisi": 1,
    "kazanma_orani": 0.0,
    "acik": [
@@ -41,32 +41,32 @@
      "sembol": "TTRAK",
      "adet": 63,
      "giris": 315.31,
-     "fiyat": 302.25,
-     "kar_yuzde": -4.14,
+     "fiyat": 301.75,
+     "kar_yuzde": -4.3,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "GOZDE",
      "adet": 1365,
      "giris": 14.63,
-     "fiyat": 14.23,
-     "kar_yuzde": -2.76,
+     "fiyat": 14.22,
+     "kar_yuzde": -2.83,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "HTTBT",
      "adet": 740,
      "giris": 26.99,
-     "fiyat": 26.5,
-     "kar_yuzde": -1.8,
+     "fiyat": 26.62,
+     "kar_yuzde": -1.36,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "DOHOL",
      "adet": 1283,
      "giris": 15.57,
-     "fiyat": 15.22,
-     "kar_yuzde": -2.22,
+     "fiyat": 15.21,
+     "kar_yuzde": -2.28,
      "zaman": "2026-12-02 10:00"
     }
    ],
@@ -102,8 +102,8 @@
  "tarama": [
   {
    "sembol": "THYAO",
-   "fiyat": 318.0,
-   "gunluk_degisim": 0.24,
+   "fiyat": 319.0,
+   "gunluk_degisim": 0.55,
    "rsi": 59.2,
    "hacim_orani": 0.62,
    "uyan": [
@@ -112,8 +112,8 @@
   },
   {
    "sembol": "HTTBT",
-   "fiyat": 26.5,
-   "gunluk_degisim": -0.6,
+   "fiyat": 26.62,
+   "gunluk_degisim": -0.15,
    "rsi": 30.5,
    "hacim_orani": 0.68,
    "uyan": [
