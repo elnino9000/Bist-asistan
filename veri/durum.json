@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-03 16:48",
+ "guncelleme": "2026-12-03 16:59",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 10951.2,
+  "endeks": 10946.3,
   "sma50": 11672.3,
-  "gunluk_degisim": -1.41,
+  "gunluk_degisim": -1.45,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 18932.26,
-   "toplam": 96660.44,
-   "kar": -3339.56,
-   "kar_yuzde": -3.34,
+   "toplam": 96769.77,
+   "kar": -3230.23,
+   "kar_yuzde": -3.23,
    "islem_sayisi": 1,
    "kazanma_orani": 0.0,
    "acik": [
@@ -41,32 +41,32 @@
      "sembol": "TTRAK",
      "adet": 63,
      "giris": 315.31,
-     "fiyat": 300.75,
-     "kar_yuzde": -4.62,
+     "fiyat": 301.0,
+     "kar_yuzde": -4.54,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "GOZDE",
      "adet": 1365,
      "giris": 14.63,
-     "fiyat": 14.31,
-     "kar_yuzde": -2.22,
+     "fiyat": 14.38,
+     "kar_yuzde": -1.74,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "HTTBT",
      "adet": 740,
      "giris": 26.99,
-     "fiyat": 26.58,
-     "kar_yuzde": -1.51,
+     "fiyat": 26.56,
+     "kar_yuzde": -1.58,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "DOHOL",
      "adet": 1283,
      "giris": 15.57,
-     "fiyat": 15.26,
-     "kar_yuzde": -1.96,
+     "fiyat": 15.27,
+     "kar_yuzde": -1.9,
      "zaman": "2026-12-02 10:00"
     }
    ],
@@ -102,8 +102,8 @@
  "tarama": [
   {
    "sembol": "THYAO",
-   "fiyat": 317.25,
-   "gunluk_degisim": 0.0,
+   "fiyat": 317.75,
+   "gunluk_degisim": 0.16,
    "rsi": 59.2,
    "hacim_orani": 0.62,
    "uyan": [
@@ -112,8 +112,8 @@
   },
   {
    "sembol": "HTTBT",
-   "fiyat": 26.58,
-   "gunluk_degisim": -0.3,
+   "fiyat": 26.56,
+   "gunluk_degisim": -0.38,
    "rsi": 30.5,
    "hacim_orani": 0.68,
    "uyan": [
