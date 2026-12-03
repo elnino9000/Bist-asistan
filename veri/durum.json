@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-03 13:11",
+ "guncelleme": "2026-12-03 13:22",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 11047.4,
+  "endeks": 11038.9,
   "sma50": 11672.3,
-  "gunluk_degisim": -0.54,
+  "gunluk_degisim": -0.62,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 159.07,
-   "toplam": 97879.01,
-   "kar": -2120.99,
-   "kar_yuzde": -2.12,
+   "toplam": 97754.68,
+   "kar": -2245.32,
+   "kar_yuzde": -2.25,
    "islem_sayisi": 0,
    "kazanma_orani": null,
    "acik": [
@@ -49,24 +49,24 @@
      "sembol": "GOZDE",
      "adet": 1365,
      "giris": 14.63,
-     "fiyat": 14.34,
-     "kar_yuzde": -2.01,
+     "fiyat": 14.28,
+     "kar_yuzde": -2.42,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "HTTBT",
      "adet": 740,
      "giris": 26.99,
-     "fiyat": 26.94,
-     "kar_yuzde": -0.17,
+     "fiyat": 26.9,
+     "kar_yuzde": -0.32,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "DOHOL",
      "adet": 1283,
      "giris": 15.57,
-     "fiyat": 15.43,
-     "kar_yuzde": -0.87,
+     "fiyat": 15.42,
+     "kar_yuzde": -0.94,
      "zaman": "2026-12-02 10:00"
     },
     {
@@ -98,8 +98,8 @@
  "tarama": [
   {
    "sembol": "HTTBT",
-   "fiyat": 26.94,
-   "gunluk_degisim": 1.05,
+   "fiyat": 26.9,
+   "gunluk_degisim": 0.9,
    "rsi": 30.5,
    "hacim_orani": 0.68,
    "uyan": [
@@ -108,8 +108,8 @@
   },
   {
    "sembol": "THYAO",
-   "fiyat": 320.0,
-   "gunluk_degisim": 0.87,
+   "fiyat": 319.75,
+   "gunluk_degisim": 0.79,
    "rsi": 59.2,
    "hacim_orani": 0.62,
    "uyan": [
