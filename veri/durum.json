@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04 18:02",
+ "guncelleme": "2026-12-04 18:12",
  "seans_acik": false,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 7.1,
-   "toplam": 96458.98,
-   "kar": -3541.02,
-   "kar_yuzde": -3.54,
+   "toplam": 96323.31,
+   "kar": -3676.69,
+   "kar_yuzde": -3.68,
    "islem_sayisi": 1,
    "kazanma_orani": 0.0,
    "acik": [
@@ -49,8 +49,8 @@
      "sembol": "GOZDE",
      "adet": 1365,
      "giris": 14.63,
-     "fiyat": 14.25,
-     "kar_yuzde": -2.63,
+     "fiyat": 14.15,
+     "kar_yuzde": -3.31,
      "zaman": "2026-12-02 10:00"
     },
     {
@@ -65,16 +65,16 @@
      "sembol": "DOHOL",
      "adet": 1283,
      "giris": 15.57,
-     "fiyat": 15.06,
-     "kar_yuzde": -3.25,
+     "fiyat": 15.04,
+     "kar_yuzde": -3.38,
      "zaman": "2026-12-02 10:00"
     },
     {
      "sembol": "ALBRK",
      "adet": 2649,
      "giris": 7.14,
-     "fiyat": 7.1,
-     "kar_yuzde": -0.52,
+     "fiyat": 7.11,
+     "kar_yuzde": -0.38,
      "zaman": "2026-12-04 17:29"
     }
    ],
@@ -120,8 +120,8 @@
   },
   {
    "sembol": "RYGYO",
-   "fiyat": 41.02,
-   "gunluk_degisim": 1.53,
+   "fiyat": 40.64,
+   "gunluk_degisim": 0.59,
    "rsi": 30.8,
    "hacim_orani": 1.04,
    "uyan": [
@@ -130,8 +130,8 @@
   },
   {
    "sembol": "MAVI",
-   "fiyat": 30.62,
-   "gunluk_degisim": 1.06,
+   "fiyat": 30.42,
+   "gunluk_degisim": 0.4,
    "rsi": 30.2,
    "hacim_orani": 0.84,
    "uyan": [
@@ -139,19 +139,9 @@
    ]
   },
   {
-   "sembol": "GOZDE",
-   "fiyat": 14.25,
-   "gunluk_degisim": 0.28,
-   "rsi": 31.5,
-   "hacim_orani": 0.36,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
    "sembol": "GLYHO",
-   "fiyat": 14.24,
-   "gunluk_degisim": -0.42,
+   "fiyat": 14.23,
+   "gunluk_degisim": -0.49,
    "rsi": 31.4,
    "hacim_orani": 0.78,
    "uyan": [
@@ -170,8 +160,8 @@
   },
   {
    "sembol": "CCOLA",
-   "fiyat": 81.35,
-   "gunluk_degisim": -1.81,
+   "fiyat": 81.05,
+   "gunluk_degisim": -2.17,
    "rsi": 62.8,
    "hacim_orani": 0.78,
    "uyan": [
@@ -180,8 +170,8 @@
   },
   {
    "sembol": "AKBNK",
-   "fiyat": 57.95,
-   "gunluk_degisim": -2.11,
+   "fiyat": 57.9,
+   "gunluk_degisim": -2.2,
    "rsi": 31.3,
    "hacim_orani": 1.09,
    "uyan": [
@@ -190,8 +180,8 @@
   },
   {
    "sembol": "ALBRK",
-   "fiyat": 7.1,
-   "gunluk_degisim": -3.53,
+   "fiyat": 7.11,
+   "gunluk_degisim": -3.4,
    "rsi": 28.0,
    "hacim_orani": 1.32,
    "uyan": [
