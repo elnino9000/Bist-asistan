@@ -6,36 +6,8 @@
    "islemler": []
   },
   "geri_donus": {
-   "nakit": 7.100841880037478,
+   "nakit": 74491.84759582003,
    "pozisyonlar": {
-    "TTRAK": {
-     "adet": 63,
-     "giris": 315.31499999999994,
-     "tepe": 316.5,
-     "zaman": "2026-12-02 10:00",
-     "puan": 20.89
-    },
-    "GOZDE": {
-     "adet": 1365,
-     "giris": 14.634619999999998,
-     "tepe": 14.76,
-     "zaman": "2026-12-02 10:00",
-     "puan": 15.5
-    },
-    "HTTBT": {
-     "adet": 740,
-     "giris": 26.986959999999996,
-     "tepe": 27.26,
-     "zaman": "2026-12-02 10:00",
-     "puan": 14.8
-    },
-    "DOHOL": {
-     "adet": 1283,
-     "giris": 15.565549999999998,
-     "tepe": 15.75,
-     "zaman": "2026-12-02 10:00",
-     "puan": 12.64
-    },
     "ALBRK": {
      "adet": 2649,
      "giris": 7.137129999999999,
@@ -54,6 +26,50 @@
      "cikis_zaman": "2026-12-03 15:54",
      "kar": -1185.94,
      "kar_yuzde": -5.94,
+     "neden": "zarar kes"
+    },
+    {
+     "sembol": "TTRAK",
+     "adet": 63,
+     "giris": 315.31,
+     "cikis": 300.45,
+     "giris_zaman": "2026-12-02 10:00",
+     "cikis_zaman": "2026-12-12 03:23",
+     "kar": -955.47,
+     "kar_yuzde": -4.81,
+     "neden": "sure doldu"
+    },
+    {
+     "sembol": "GOZDE",
+     "adet": 1365,
+     "giris": 14.63,
+     "cikis": 14.23,
+     "giris_zaman": "2026-12-02 10:00",
+     "cikis_zaman": "2026-12-12 03:23",
+     "kar": -577.51,
+     "kar_yuzde": -2.89,
+     "neden": "sure doldu"
+    },
+    {
+     "sembol": "HTTBT",
+     "adet": 740,
+     "giris": 26.99,
+     "cikis": 23.6,
+     "giris_zaman": "2026-12-02 10:00",
+     "cikis_zaman": "2026-12-12 03:23",
+     "kar": -2526.49,
+     "kar_yuzde": -12.65,
+     "neden": "zarar kes"
+    },
+    {
+     "sembol": "DOHOL",
+     "adet": 1283,
+     "giris": 15.57,
+     "cikis": 14.62,
+     "giris_zaman": "2026-12-02 10:00",
+     "cikis_zaman": "2026-12-12 03:23",
+     "kar": -1237.83,
+     "kar_yuzde": -6.2,
      "neden": "zarar kes"
     }
    ]
