@@ -6,7 +6,7 @@
    "islemler": []
   },
   "geri_donus": {
-   "nakit": 9.899977060047604,
+   "nakit": 18899.46410446005,
    "pozisyonlar": {
     "GLYHO": {
      "adet": 1416,
@@ -21,13 +21,6 @@
      "tepe": 0.83,
      "zaman": "2026-12-15 10:03",
      "puan": 13.0
-    },
-    "KAYSE": {
-     "adet": 9370,
-     "giris": 2.1321299999999996,
-     "tepe": 2.1321299999999996,
-     "zaman": "2026-12-15 10:03",
-     "puan": 12.69
     },
     "ISGYO": {
      "adet": 1244,
@@ -110,6 +103,17 @@
      "kar": -294.58,
      "kar_yuzde": -1.56,
      "neden": "sure doldu"
+    },
+    {
+     "sembol": "KAYSE",
+     "adet": 9370,
+     "giris": 2.13,
+     "cikis": 2.02,
+     "giris_zaman": "2026-12-15 10:03",
+     "cikis_zaman": "2026-12-15 18:10",
+     "kar": -1088.49,
+     "kar_yuzde": -5.45,
+     "neden": "zarar kes"
     }
    ]
   },
