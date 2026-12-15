@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-15 05:22",
+ "guncelleme": "2026-12-15 05:33",
  "seans_acik": false,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
   "endeks": 10888.3,
-  "sma50": 11421.9,
-  "gunluk_degisim": 1.04,
+  "sma50": 11394.2,
+  "gunluk_degisim": 0.0,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
