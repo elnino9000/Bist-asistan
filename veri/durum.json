@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-15 09:52",
- "seans_acik": false,
+ "guncelleme": "2026-12-15 10:03",
+ "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
@@ -30,13 +30,54 @@
    "aciklama": "Asiri dusen hissede tepki yukselisi arar: RSI cok dusuk, uzun trend bozulmamis.",
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
-   "nakit": 93103.53,
-   "toplam": 93103.53,
-   "kar": -6896.47,
-   "kar_yuzde": -6.9,
+   "nakit": 9.9,
+   "toplam": 92917.62,
+   "kar": -7082.38,
+   "kar_yuzde": -7.08,
    "islem_sayisi": 6,
    "kazanma_orani": 0.0,
-   "acik": [],
+   "acik": [
+    {
+     "sembol": "GLYHO",
+     "adet": 1416,
+     "giris": 14.1,
+     "fiyat": 14.09,
+     "kar_yuzde": -0.1,
+     "zaman": "2026-12-15 10:03"
+    },
+    {
+     "sembol": "CANTE",
+     "adet": 24341,
+     "giris": 0.82,
+     "fiyat": 0.82,
+     "kar_yuzde": -0.1,
+     "zaman": "2026-12-15 10:03"
+    },
+    {
+     "sembol": "KAYSE",
+     "adet": 9370,
+     "giris": 2.13,
+     "fiyat": 2.13,
+     "kar_yuzde": -0.1,
+     "zaman": "2026-12-15 10:03"
+    },
+    {
+     "sembol": "ISGYO",
+     "adet": 1244,
+     "giris": 16.06,
+     "fiyat": 16.04,
+     "kar_yuzde": -0.1,
+     "zaman": "2026-12-15 10:03"
+    },
+    {
+     "sembol": "ISCTR",
+     "adet": 1160,
+     "giris": 11.29,
+     "fiyat": 11.28,
+     "kar_yuzde": -0.1,
+     "zaman": "2026-12-15 10:03"
+    }
+   ],
    "son_islemler": [
     {
      "sembol": "ALBRK",
