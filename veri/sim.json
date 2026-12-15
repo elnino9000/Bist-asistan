@@ -6,16 +6,8 @@
    "islemler": []
   },
   "geri_donus": {
-   "nakit": 74491.84759582003,
-   "pozisyonlar": {
-    "ALBRK": {
-     "adet": 2649,
-     "giris": 7.137129999999999,
-     "tepe": 7.137129999999999,
-     "zaman": "2026-12-04 17:29",
-     "puan": 11.97
-    }
-   },
+   "nakit": 93103.52832478003,
+   "pozisyonlar": {},
    "islemler": [
     {
      "sembol": "MAVI",
@@ -71,6 +63,17 @@
      "kar": -1237.83,
      "kar_yuzde": -6.2,
      "neden": "zarar kes"
+    },
+    {
+     "sembol": "ALBRK",
+     "adet": 2649,
+     "giris": 7.14,
+     "cikis": 7.03,
+     "giris_zaman": "2026-12-04 17:29",
+     "cikis_zaman": "2026-12-15 03:56",
+     "kar": -294.58,
+     "kar_yuzde": -1.56,
+     "neden": "sure doldu"
     }
    ]
   },
