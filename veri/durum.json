@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-16 10:58",
+ "guncelleme": "2026-12-16 11:09",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 10897.5,
+  "endeks": 10890.2,
   "sma50": 11394.2,
-  "gunluk_degisim": 0.08,
+  "gunluk_degisim": 0.02,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 40.35,
-   "toplam": 91203.7,
-   "kar": -8796.3,
-   "kar_yuzde": -8.8,
+   "toplam": 91044.67,
+   "kar": -8955.33,
+   "kar_yuzde": -8.96,
    "islem_sayisi": 7,
    "kazanma_orani": 0.0,
    "acik": [
@@ -41,8 +41,8 @@
      "sembol": "GLYHO",
      "adet": 1416,
      "giris": 14.1,
-     "fiyat": 13.99,
-     "kar_yuzde": -0.81,
+     "fiyat": 13.98,
+     "kar_yuzde": -0.88,
      "zaman": "2026-12-15 10:03"
     },
     {
@@ -57,8 +57,8 @@
      "sembol": "ISGYO",
      "adet": 1244,
      "giris": 16.06,
-     "fiyat": 15.95,
-     "kar_yuzde": -0.66,
+     "fiyat": 15.82,
+     "kar_yuzde": -1.47,
      "zaman": "2026-12-15 10:03"
     },
     {
@@ -73,8 +73,8 @@
      "sembol": "AKBNK",
      "adet": 337,
      "giris": 55.91,
-     "fiyat": 55.9,
-     "kar_yuzde": -0.01,
+     "fiyat": 55.95,
+     "kar_yuzde": 0.08,
      "zaman": "2026-12-16 10:03"
     }
    ],
@@ -176,8 +176,8 @@
  "tarama": [
   {
    "sembol": "PGSUS",
-   "fiyat": 166.1,
-   "gunluk_degisim": 4.33,
+   "fiyat": 166.5,
+   "gunluk_degisim": 4.59,
    "rsi": 65.4,
    "hacim_orani": 1.39,
    "uyan": [
@@ -196,8 +196,8 @@
   },
   {
    "sembol": "TBORG",
-   "fiyat": 104.3,
-   "gunluk_degisim": -0.1,
+   "fiyat": 104.5,
+   "gunluk_degisim": 0.1,
    "rsi": 28.8,
    "hacim_orani": 2.28,
    "uyan": [
@@ -206,8 +206,8 @@
   },
   {
    "sembol": "FROTO",
-   "fiyat": 60.65,
-   "gunluk_degisim": -0.25,
+   "fiyat": 60.8,
+   "gunluk_degisim": 0.0,
    "rsi": 31.1,
    "hacim_orani": 1.11,
    "uyan": [
@@ -215,19 +215,9 @@
    ]
   },
   {
-   "sembol": "AKBNK",
-   "fiyat": 55.9,
-   "gunluk_degisim": -0.27,
-   "rsi": 28.0,
-   "hacim_orani": 0.86,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
    "sembol": "MPARK",
-   "fiyat": 446.5,
-   "gunluk_degisim": -0.28,
+   "fiyat": 447.0,
+   "gunluk_degisim": -0.17,
    "rsi": 59.0,
    "hacim_orani": 1.31,
    "uyan": [
@@ -235,19 +225,19 @@
    ]
   },
   {
-   "sembol": "HLGYO",
-   "fiyat": 1.99,
-   "gunluk_degisim": -0.5,
-   "rsi": 31.5,
-   "hacim_orani": 1.14,
+   "sembol": "AKBNK",
+   "fiyat": 55.95,
+   "gunluk_degisim": -0.18,
+   "rsi": 28.0,
+   "hacim_orani": 0.86,
    "uyan": [
     "geri_donus"
    ]
   },
   {
    "sembol": "AKCNS",
-   "fiyat": 155.3,
-   "gunluk_degisim": -0.64,
+   "fiyat": 155.7,
+   "gunluk_degisim": -0.38,
    "rsi": 31.6,
    "hacim_orani": 0.86,
    "uyan": [
@@ -256,8 +246,8 @@
   },
   {
    "sembol": "ARCLK",
-   "fiyat": 58.4,
-   "gunluk_degisim": -0.76,
+   "fiyat": 58.35,
+   "gunluk_degisim": -0.85,
    "rsi": 30.3,
    "hacim_orani": 0.7,
    "uyan": [
@@ -275,9 +265,19 @@
    ]
   },
   {
+   "sembol": "HLGYO",
+   "fiyat": 1.98,
+   "gunluk_degisim": -1.0,
+   "rsi": 31.5,
+   "hacim_orani": 1.14,
+   "uyan": [
+    "geri_donus"
+   ]
+  },
+  {
    "sembol": "CCOLA",
-   "fiyat": 80.0,
-   "gunluk_degisim": -0.99,
+   "fiyat": 79.85,
+   "gunluk_degisim": -1.18,
    "rsi": 55.2,
    "hacim_orani": 1.67,
    "uyan": [
@@ -286,8 +286,8 @@
   },
   {
    "sembol": "YKBNK",
-   "fiyat": 30.86,
-   "gunluk_degisim": -1.15,
+   "fiyat": 30.84,
+   "gunluk_degisim": -1.22,
    "rsi": 30.9,
    "hacim_orani": 0.97,
    "uyan": [
@@ -296,8 +296,8 @@
   },
   {
    "sembol": "ALBRK",
-   "fiyat": 6.94,
-   "gunluk_degisim": -1.42,
+   "fiyat": 6.93,
+   "gunluk_degisim": -1.56,
    "rsi": 31.3,
    "hacim_orani": 0.66,
    "uyan": [
@@ -306,8 +306,8 @@
   },
   {
    "sembol": "VAKBN",
-   "fiyat": 27.32,
-   "gunluk_degisim": -3.6,
+   "fiyat": 27.3,
+   "gunluk_degisim": -3.67,
    "rsi": 31.8,
    "hacim_orani": 1.11,
    "uyan": [
