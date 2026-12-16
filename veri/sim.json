@@ -6,7 +6,7 @@
    "islemler": []
   },
   "geri_donus": {
-   "nakit": 40.352383010056656,
+   "nakit": 18502.532562170058,
    "pozisyonlar": {
     "GLYHO": {
      "adet": 1416,
@@ -14,13 +14,6 @@
      "tepe": 14.25,
      "zaman": "2026-12-15 10:03",
      "puan": 15.98
-    },
-    "CANTE": {
-     "adet": 24341,
-     "giris": 0.8208199999999999,
-     "tepe": 0.83,
-     "zaman": "2026-12-15 10:03",
-     "puan": 13.0
     },
     "ISGYO": {
      "adet": 1244,
@@ -120,6 +113,17 @@
      "cikis_zaman": "2026-12-15 18:10",
      "kar": -1088.49,
      "kar_yuzde": -5.45,
+     "neden": "zarar kes"
+    },
+    {
+     "sembol": "CANTE",
+     "adet": 24341,
+     "giris": 0.82,
+     "cikis": 0.76,
+     "giris_zaman": "2026-12-15 10:03",
+     "cikis_zaman": "2026-12-16 18:03",
+     "kar": -1517.4,
+     "kar_yuzde": -7.59,
      "neden": "zarar kes"
     }
    ]
