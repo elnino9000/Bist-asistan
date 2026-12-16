@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-16 09:52",
- "seans_acik": false,
+ "guncelleme": "2026-12-16 10:03",
+ "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
@@ -30,10 +30,10 @@
    "aciklama": "Asiri dusen hissede tepki yukselisi arar: RSI cok dusuk, uzun trend bozulmamis.",
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
-   "nakit": 18899.46,
-   "toplam": 91263.99,
-   "kar": -8736.01,
-   "kar_yuzde": -8.74,
+   "nakit": 40.35,
+   "toplam": 91226.33,
+   "kar": -8773.67,
+   "kar_yuzde": -8.77,
    "islem_sayisi": 7,
    "kazanma_orani": 0.0,
    "acik": [
@@ -68,6 +68,14 @@
      "fiyat": 11.16,
      "kar_yuzde": -1.16,
      "zaman": "2026-12-15 10:03"
+    },
+    {
+     "sembol": "AKBNK",
+     "adet": 337,
+     "giris": 55.91,
+     "fiyat": 55.85,
+     "kar_yuzde": -0.1,
+     "zaman": "2026-12-16 10:03"
     }
    ],
    "son_islemler": [
