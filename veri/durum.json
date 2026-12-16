@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-16 14:58",
+ "guncelleme": "2026-12-16 15:09",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 10783.0,
+  "endeks": 10774.2,
   "sma50": 11394.2,
-  "gunluk_degisim": -0.97,
+  "gunluk_degisim": -1.05,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 40.35,
-   "toplam": 90289.88,
-   "kar": -9710.12,
-   "kar_yuzde": -9.71,
+   "toplam": 90300.56,
+   "kar": -9699.44,
+   "kar_yuzde": -9.7,
    "islem_sayisi": 7,
    "kazanma_orani": 0.0,
    "acik": [
@@ -41,8 +41,8 @@
      "sembol": "GLYHO",
      "adet": 1416,
      "giris": 14.1,
-     "fiyat": 13.87,
-     "kar_yuzde": -1.66,
+     "fiyat": 13.85,
+     "kar_yuzde": -1.8,
      "zaman": "2026-12-15 10:03"
     },
     {
@@ -57,16 +57,16 @@
      "sembol": "ISGYO",
      "adet": 1244,
      "giris": 16.06,
-     "fiyat": 15.69,
-     "kar_yuzde": -2.28,
+     "fiyat": 15.74,
+     "kar_yuzde": -1.97,
      "zaman": "2026-12-15 10:03"
     },
     {
      "sembol": "ISCTR",
      "adet": 1160,
      "giris": 11.29,
-     "fiyat": 11.09,
-     "kar_yuzde": -1.78,
+     "fiyat": 11.07,
+     "kar_yuzde": -1.96,
      "zaman": "2026-12-15 10:03"
     },
     {
@@ -176,8 +176,8 @@
  "tarama": [
   {
    "sembol": "YATAS",
-   "fiyat": 18.69,
-   "gunluk_degisim": 5.71,
+   "fiyat": 18.64,
+   "gunluk_degisim": 5.43,
    "rsi": 31.8,
    "hacim_orani": 0.6,
    "uyan": [
@@ -205,16 +205,6 @@
    ]
   },
   {
-   "sembol": "ISCTR",
-   "fiyat": 11.09,
-   "gunluk_degisim": -0.63,
-   "rsi": 28.9,
-   "hacim_orani": 1.33,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
    "sembol": "YKBNK",
    "fiyat": 30.62,
    "gunluk_degisim": -0.65,
@@ -235,9 +225,19 @@
    ]
   },
   {
+   "sembol": "ISCTR",
+   "fiyat": 11.07,
+   "gunluk_degisim": -0.81,
+   "rsi": 28.9,
+   "hacim_orani": 1.33,
+   "uyan": [
+    "geri_donus"
+   ]
+  },
+  {
    "sembol": "MPARK",
-   "fiyat": 447.5,
-   "gunluk_degisim": -0.78,
+   "fiyat": 447.25,
+   "gunluk_degisim": -0.83,
    "rsi": 60.2,
    "hacim_orani": 1.42,
    "uyan": [
@@ -255,6 +255,16 @@
    ]
   },
   {
+   "sembol": "THYAO",
+   "fiyat": 332.75,
+   "gunluk_degisim": -1.41,
+   "rsi": 69.5,
+   "hacim_orani": 1.37,
+   "uyan": [
+    "trend"
+   ]
+  },
+  {
    "sembol": "ARCLK",
    "fiyat": 57.9,
    "gunluk_degisim": -1.45,
@@ -265,19 +275,9 @@
    ]
   },
   {
-   "sembol": "THYAO",
-   "fiyat": 332.5,
-   "gunluk_degisim": -1.48,
-   "rsi": 69.5,
-   "hacim_orani": 1.37,
-   "uyan": [
-    "trend"
-   ]
-  },
-  {
    "sembol": "SELEC",
-   "fiyat": 93.9,
-   "gunluk_degisim": -2.74,
+   "fiyat": 94.35,
+   "gunluk_degisim": -2.28,
    "rsi": 55.7,
    "hacim_orani": 0.74,
    "uyan": [
