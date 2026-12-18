@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-18 17:22",
+ "guncelleme": "2026-12-18 17:33",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 10994.8,
+  "endeks": 10993.6,
   "sma50": 11305.3,
-  "gunluk_degisim": 0.95,
+  "gunluk_degisim": 0.94,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 24.99,
-   "toplam": 89857.67,
-   "kar": -10142.33,
-   "kar_yuzde": -10.14,
+   "toplam": 89877.39,
+   "kar": -10122.61,
+   "kar_yuzde": -10.12,
    "islem_sayisi": 8,
    "kazanma_orani": 0.0,
    "acik": [
@@ -41,16 +41,16 @@
      "sembol": "GLYHO",
      "adet": 1416,
      "giris": 14.1,
-     "fiyat": 14.03,
-     "kar_yuzde": -0.53,
+     "fiyat": 14.0,
+     "kar_yuzde": -0.74,
      "zaman": "2026-12-15 10:03"
     },
     {
      "sembol": "ISGYO",
      "adet": 1244,
      "giris": 16.06,
-     "fiyat": 16.02,
-     "kar_yuzde": -0.22,
+     "fiyat": 16.07,
+     "kar_yuzde": 0.09,
      "zaman": "2026-12-15 10:03"
     },
     {
@@ -196,9 +196,19 @@
    ]
   },
   {
+   "sembol": "EKGYO",
+   "fiyat": 15.1,
+   "gunluk_degisim": 1.75,
+   "rsi": 30.2,
+   "hacim_orani": 1.02,
+   "uyan": [
+    "geri_donus"
+   ]
+  },
+  {
    "sembol": "THYAO",
-   "fiyat": 336.75,
-   "gunluk_degisim": 1.74,
+   "fiyat": 336.5,
+   "gunluk_degisim": 1.66,
    "rsi": 61.6,
    "hacim_orani": 0.81,
    "uyan": [
@@ -206,11 +216,11 @@
    ]
   },
   {
-   "sembol": "EKGYO",
-   "fiyat": 15.08,
-   "gunluk_degisim": 1.62,
-   "rsi": 30.2,
-   "hacim_orani": 1.02,
+   "sembol": "KLMSN",
+   "fiyat": 14.79,
+   "gunluk_degisim": 1.37,
+   "rsi": 29.8,
+   "hacim_orani": 0.39,
    "uyan": [
     "geri_donus"
    ]
@@ -226,19 +236,9 @@
    ]
   },
   {
-   "sembol": "KLMSN",
-   "fiyat": 14.76,
-   "gunluk_degisim": 1.17,
-   "rsi": 29.8,
-   "hacim_orani": 0.39,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
    "sembol": "ZRGYO",
-   "fiyat": 16.08,
-   "gunluk_degisim": 0.75,
+   "fiyat": 16.12,
+   "gunluk_degisim": 1.0,
    "rsi": 30.7,
    "hacim_orani": 1.45,
    "uyan": [
@@ -257,8 +257,8 @@
   },
   {
    "sembol": "ARCLK",
-   "fiyat": 57.75,
-   "gunluk_degisim": -0.52,
+   "fiyat": 57.95,
+   "gunluk_degisim": -0.17,
    "rsi": 29.4,
    "hacim_orani": 0.75,
    "uyan": [
