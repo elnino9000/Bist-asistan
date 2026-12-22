@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-22 17:34",
+ "guncelleme": "2026-12-22 17:45",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 10932.1,
+  "endeks": 10935.8,
   "sma50": 11257.9,
-  "gunluk_degisim": -1.49,
+  "gunluk_degisim": -1.46,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 24.99,
-   "toplam": 91035.71,
-   "kar": -8964.29,
-   "kar_yuzde": -8.96,
+   "toplam": 90919.44,
+   "kar": -9080.56,
+   "kar_yuzde": -9.08,
    "islem_sayisi": 8,
    "kazanma_orani": 0.0,
    "acik": [
@@ -49,8 +49,8 @@
      "sembol": "ISGYO",
      "adet": 1244,
      "giris": 16.06,
-     "fiyat": 16.0,
-     "kar_yuzde": -0.35,
+     "fiyat": 15.86,
+     "kar_yuzde": -1.22,
      "zaman": "2026-12-15 10:03"
     },
     {
@@ -65,16 +65,16 @@
      "sembol": "AKBNK",
      "adet": 337,
      "giris": 55.91,
-     "fiyat": 57.6,
-     "kar_yuzde": 3.03,
+     "fiyat": 57.65,
+     "kar_yuzde": 3.12,
      "zaman": "2026-12-16 10:03"
     },
     {
      "sembol": "VAKBN",
      "adet": 684,
      "giris": 26.99,
-     "fiyat": 26.16,
-     "kar_yuzde": -3.06,
+     "fiyat": 26.22,
+     "kar_yuzde": -2.84,
      "zaman": "2026-12-17 15:36"
     }
    ],
@@ -187,8 +187,8 @@
  "tarama": [
   {
    "sembol": "GARAN",
-   "fiyat": 140.1,
-   "gunluk_degisim": -0.5,
+   "fiyat": 140.0,
+   "gunluk_degisim": -0.57,
    "rsi": 53.4,
    "hacim_orani": 0.85,
    "uyan": [
@@ -207,8 +207,8 @@
   },
   {
    "sembol": "MPARK",
-   "fiyat": 442.25,
-   "gunluk_degisim": -1.72,
+   "fiyat": 443.0,
+   "gunluk_degisim": -1.56,
    "rsi": 58.6,
    "hacim_orani": 0.89,
    "uyan": [
@@ -216,19 +216,9 @@
    ]
   },
   {
-   "sembol": "TBORG",
-   "fiyat": 100.7,
-   "gunluk_degisim": -1.76,
-   "rsi": 29.3,
-   "hacim_orani": 1.25,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
    "sembol": "BRSAN",
-   "fiyat": 682.5,
-   "gunluk_degisim": -1.87,
+   "fiyat": 683.5,
+   "gunluk_degisim": -1.73,
    "rsi": 59.9,
    "hacim_orani": 0.8,
    "uyan": [
@@ -237,8 +227,8 @@
   },
   {
    "sembol": "THYAO",
-   "fiyat": 333.0,
-   "gunluk_degisim": -1.91,
+   "fiyat": 333.5,
+   "gunluk_degisim": -1.77,
    "rsi": 66.3,
    "hacim_orani": 0.7,
    "uyan": [
@@ -246,9 +236,19 @@
    ]
   },
   {
+   "sembol": "TBORG",
+   "fiyat": 100.6,
+   "gunluk_degisim": -1.85,
+   "rsi": 29.3,
+   "hacim_orani": 1.25,
+   "uyan": [
+    "geri_donus"
+   ]
+  },
+  {
    "sembol": "TSKB",
-   "fiyat": 8.1,
-   "gunluk_degisim": -4.26,
+   "fiyat": 8.09,
+   "gunluk_degisim": -4.37,
    "rsi": 31.1,
    "hacim_orani": 4.5,
    "uyan": [
