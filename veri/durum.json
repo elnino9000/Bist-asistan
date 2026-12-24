@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-24 17:44",
+ "guncelleme": "2026-12-24 17:55",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 11080.3,
+  "endeks": 11087.7,
   "sma50": 11207.5,
-  "gunluk_degisim": 1.2,
+  "gunluk_degisim": 1.26,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 56.37,
-   "toplam": 95374.67,
-   "kar": -4625.33,
-   "kar_yuzde": -4.63,
+   "toplam": 95266.21,
+   "kar": -4733.79,
+   "kar_yuzde": -4.73,
    "islem_sayisi": 10,
    "kazanma_orani": 20.0,
    "acik": [
@@ -49,16 +49,16 @@
      "sembol": "AKBNK",
      "adet": 337,
      "giris": 55.91,
-     "fiyat": 59.0,
-     "kar_yuzde": 5.53,
+     "fiyat": 58.9,
+     "kar_yuzde": 5.36,
      "zaman": "2026-12-16 10:03"
     },
     {
      "sembol": "VAKBN",
      "adet": 684,
      "giris": 26.99,
-     "fiyat": 26.82,
-     "kar_yuzde": -0.62,
+     "fiyat": 26.78,
+     "kar_yuzde": -0.77,
      "zaman": "2026-12-17 15:36"
     },
     {
@@ -73,8 +73,8 @@
      "sembol": "TBORG",
      "adet": 158,
      "giris": 99.75,
-     "fiyat": 100.7,
-     "kar_yuzde": 0.95,
+     "fiyat": 100.4,
+     "kar_yuzde": 0.65,
      "zaman": "2026-12-23 16:18"
     }
    ],
@@ -219,8 +219,8 @@
   },
   {
    "sembol": "ECZYT",
-   "fiyat": 138.9,
-   "gunluk_degisim": 9.63,
+   "fiyat": 139.2,
+   "gunluk_degisim": 9.87,
    "rsi": 31.7,
    "hacim_orani": 0.86,
    "uyan": [
@@ -228,19 +228,9 @@
    ]
   },
   {
-   "sembol": "PSGYO",
-   "fiyat": 1.13,
-   "gunluk_degisim": 8.65,
-   "rsi": 28.6,
-   "hacim_orani": 0.75,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
    "sembol": "KRONT",
-   "fiyat": 21.62,
-   "gunluk_degisim": 8.64,
+   "fiyat": 21.6,
+   "gunluk_degisim": 8.54,
    "rsi": 64.2,
    "hacim_orani": 1.06,
    "uyan": [
@@ -248,9 +238,19 @@
    ]
   },
   {
+   "sembol": "PSGYO",
+   "fiyat": 1.12,
+   "gunluk_degisim": 7.69,
+   "rsi": 28.6,
+   "hacim_orani": 0.75,
+   "uyan": [
+    "geri_donus"
+   ]
+  },
+  {
    "sembol": "ZRGYO",
-   "fiyat": 16.53,
-   "gunluk_degisim": 5.29,
+   "fiyat": 16.54,
+   "gunluk_degisim": 5.35,
    "rsi": 29.6,
    "hacim_orani": 2.45,
    "uyan": [
@@ -259,8 +259,8 @@
   },
   {
    "sembol": "EGGUB",
-   "fiyat": 70.5,
-   "gunluk_degisim": 4.44,
+   "fiyat": 70.4,
+   "gunluk_degisim": 4.3,
    "rsi": 30.1,
    "hacim_orani": 0.53,
    "uyan": [
@@ -269,8 +269,8 @@
   },
   {
    "sembol": "EGEEN",
-   "fiyat": 3882.5,
-   "gunluk_degisim": 3.74,
+   "fiyat": 3897.5,
+   "gunluk_degisim": 4.14,
    "rsi": 31.5,
    "hacim_orani": 1.08,
    "uyan": [
@@ -279,10 +279,20 @@
   },
   {
    "sembol": "PAPIL",
-   "fiyat": 4.94,
-   "gunluk_degisim": 3.35,
+   "fiyat": 4.97,
+   "gunluk_degisim": 3.97,
    "rsi": 31.9,
    "hacim_orani": 0.52,
+   "uyan": [
+    "geri_donus"
+   ]
+  },
+  {
+   "sembol": "CWENE",
+   "fiyat": 14.38,
+   "gunluk_degisim": 3.3,
+   "rsi": 31.1,
+   "hacim_orani": 0.65,
    "uyan": [
     "geri_donus"
    ]
@@ -299,20 +309,10 @@
   },
   {
    "sembol": "VAKBN",
-   "fiyat": 26.82,
-   "gunluk_degisim": 2.6,
+   "fiyat": 26.78,
+   "gunluk_degisim": 2.45,
    "rsi": 26.5,
    "hacim_orani": 1.15,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
-   "sembol": "CWENE",
-   "fiyat": 14.2,
-   "gunluk_degisim": 2.01,
-   "rsi": 31.1,
-   "hacim_orani": 0.65,
    "uyan": [
     "geri_donus"
    ]
@@ -329,8 +329,8 @@
   },
   {
    "sembol": "ASELS",
-   "fiyat": 365.0,
-   "gunluk_degisim": 1.67,
+   "fiyat": 365.25,
+   "gunluk_degisim": 1.74,
    "rsi": 59.9,
    "hacim_orani": 0.63,
    "uyan": [
@@ -339,8 +339,8 @@
   },
   {
    "sembol": "EKGYO",
-   "fiyat": 14.59,
-   "gunluk_degisim": 1.53,
+   "fiyat": 14.6,
+   "gunluk_degisim": 1.6,
    "rsi": 29.6,
    "hacim_orani": 1.13,
    "uyan": [
@@ -348,19 +348,9 @@
    ]
   },
   {
-   "sembol": "TBORG",
-   "fiyat": 100.7,
-   "gunluk_degisim": 1.26,
-   "rsi": 25.3,
-   "hacim_orani": 0.7,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
    "sembol": "ALBRK",
-   "fiyat": 6.75,
-   "gunluk_degisim": 1.2,
+   "fiyat": 6.76,
+   "gunluk_degisim": 1.35,
    "rsi": 31.7,
    "hacim_orani": 0.78,
    "uyan": [
@@ -369,8 +359,8 @@
   },
   {
    "sembol": "VAKKO",
-   "fiyat": 38.96,
-   "gunluk_degisim": 1.14,
+   "fiyat": 38.98,
+   "gunluk_degisim": 1.19,
    "rsi": 25.6,
    "hacim_orani": 0.82,
    "uyan": [
@@ -379,10 +369,20 @@
   },
   {
    "sembol": "OZKGY",
-   "fiyat": 10.41,
-   "gunluk_degisim": 1.07,
+   "fiyat": 10.4,
+   "gunluk_degisim": 0.97,
    "rsi": 29.4,
    "hacim_orani": 0.8,
+   "uyan": [
+    "geri_donus"
+   ]
+  },
+  {
+   "sembol": "TBORG",
+   "fiyat": 100.4,
+   "gunluk_degisim": 0.96,
+   "rsi": 25.3,
+   "hacim_orani": 0.7,
    "uyan": [
     "geri_donus"
    ]
@@ -398,19 +398,9 @@
    ]
   },
   {
-   "sembol": "THYAO",
-   "fiyat": 339.5,
-   "gunluk_degisim": 0.15,
-   "rsi": 63.6,
-   "hacim_orani": 0.99,
-   "uyan": [
-    "trend"
-   ]
-  },
-  {
    "sembol": "SNGYO",
-   "fiyat": 2.0,
-   "gunluk_degisim": 0.0,
+   "fiyat": 2.01,
+   "gunluk_degisim": 0.5,
    "rsi": 28.1,
    "hacim_orani": 1.24,
    "uyan": [
@@ -418,9 +408,19 @@
    ]
   },
   {
+   "sembol": "THYAO",
+   "fiyat": 339.25,
+   "gunluk_degisim": 0.07,
+   "rsi": 63.6,
+   "hacim_orani": 0.99,
+   "uyan": [
+    "trend"
+   ]
+  },
+  {
    "sembol": "MPARK",
-   "fiyat": 438.75,
-   "gunluk_degisim": -0.57,
+   "fiyat": 439.5,
+   "gunluk_degisim": -0.4,
    "rsi": 53.2,
    "hacim_orani": 0.91,
    "uyan": [
@@ -429,8 +429,8 @@
   },
   {
    "sembol": "PGSUS",
-   "fiyat": 165.0,
-   "gunluk_degisim": -1.84,
+   "fiyat": 164.9,
+   "gunluk_degisim": -1.9,
    "rsi": 64.6,
    "hacim_orani": 0.85,
    "uyan": [
