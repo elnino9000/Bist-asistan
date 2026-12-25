@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-25 16:27",
+ "guncelleme": "2026-12-25 16:38",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": false,
-  "endeks": 11072.3,
+  "endeks": 11061.1,
   "sma50": 11187.0,
-  "gunluk_degisim": -0.2,
+  "gunluk_degisim": -0.3,
   "not": "Endeks 50 gunluk ortalamanin altinda: yeni alim yapilmaz"
  },
  "stratejiler": [
@@ -31,9 +31,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 1593.51,
-   "toplam": 95649.14,
-   "kar": -4350.86,
-   "kar_yuzde": -4.35,
+   "toplam": 95485.26,
+   "kar": -4514.74,
+   "kar_yuzde": -4.51,
    "islem_sayisi": 11,
    "kazanma_orani": 27.3,
    "acik": [
@@ -41,32 +41,32 @@
      "sembol": "AKBNK",
      "adet": 337,
      "giris": 55.91,
-     "fiyat": 58.95,
-     "kar_yuzde": 5.45,
+     "fiyat": 58.8,
+     "kar_yuzde": 5.18,
      "zaman": "2026-12-16 10:03"
     },
     {
      "sembol": "VAKBN",
      "adet": 684,
      "giris": 26.99,
-     "fiyat": 26.62,
-     "kar_yuzde": -1.36,
+     "fiyat": 26.58,
+     "kar_yuzde": -1.51,
      "zaman": "2026-12-17 15:36"
     },
     {
      "sembol": "TSKB",
      "adet": 2339,
      "giris": 8.54,
-     "fiyat": 8.6,
-     "kar_yuzde": 0.72,
+     "fiyat": 8.57,
+     "kar_yuzde": 0.37,
      "zaman": "2026-12-23 16:18"
     },
     {
      "sembol": "TBORG",
      "adet": 158,
      "giris": 99.75,
-     "fiyat": 101.0,
-     "kar_yuzde": 1.25,
+     "fiyat": 100.9,
+     "kar_yuzde": 1.15,
      "zaman": "2026-12-23 16:18"
     },
     {
@@ -220,8 +220,8 @@
  "tarama": [
   {
    "sembol": "SELEC",
-   "fiyat": 121.5,
-   "gunluk_degisim": 6.21,
+   "fiyat": 121.9,
+   "gunluk_degisim": 6.56,
    "rsi": 61.7,
    "hacim_orani": 0.22,
    "uyan": [
@@ -230,8 +230,8 @@
   },
   {
    "sembol": "MPARK",
-   "fiyat": 452.5,
-   "gunluk_degisim": 3.19,
+   "fiyat": 454.75,
+   "gunluk_degisim": 3.71,
    "rsi": 51.5,
    "hacim_orani": 1.87,
    "uyan": [
@@ -249,26 +249,6 @@
    ]
   },
   {
-   "sembol": "SNGYO",
-   "fiyat": 2.04,
-   "gunluk_degisim": 1.49,
-   "rsi": 29.5,
-   "hacim_orani": 1.38,
-   "uyan": [
-    "geri_donus"
-   ]
-  },
-  {
-   "sembol": "KRONT",
-   "fiyat": 21.9,
-   "gunluk_degisim": 1.39,
-   "rsi": 70.4,
-   "hacim_orani": 0.7,
-   "uyan": [
-    "kirilim"
-   ]
-  },
-  {
    "sembol": "CANTE",
    "fiyat": 0.78,
    "gunluk_degisim": 1.3,
@@ -279,19 +259,29 @@
    ]
   },
   {
-   "sembol": "BRSAN",
-   "fiyat": 672.0,
-   "gunluk_degisim": 0.3,
-   "rsi": 50.7,
-   "hacim_orani": 0.61,
+   "sembol": "KRONT",
+   "fiyat": 21.82,
+   "gunluk_degisim": 1.02,
+   "rsi": 70.4,
+   "hacim_orani": 0.7,
    "uyan": [
-    "trend"
+    "kirilim"
+   ]
+  },
+  {
+   "sembol": "SNGYO",
+   "fiyat": 2.03,
+   "gunluk_degisim": 1.0,
+   "rsi": 29.5,
+   "hacim_orani": 1.38,
+   "uyan": [
+    "geri_donus"
    ]
   },
   {
    "sembol": "TBORG",
-   "fiyat": 101.0,
-   "gunluk_degisim": 0.3,
+   "fiyat": 100.9,
+   "gunluk_degisim": 0.2,
    "rsi": 29.8,
    "hacim_orani": 0.88,
    "uyan": [
@@ -310,8 +300,8 @@
   },
   {
    "sembol": "ASELS",
-   "fiyat": 364.25,
-   "gunluk_degisim": -0.27,
+   "fiyat": 363.75,
+   "gunluk_degisim": -0.41,
    "rsi": 63.2,
    "hacim_orani": 0.79,
    "uyan": [
@@ -329,19 +319,19 @@
    ]
   },
   {
-   "sembol": "TOASO",
-   "fiyat": 288.5,
-   "gunluk_degisim": -0.77,
-   "rsi": 68.1,
-   "hacim_orani": 0.37,
+   "sembol": "THYAO",
+   "fiyat": 336.25,
+   "gunluk_degisim": -1.18,
+   "rsi": 64.3,
+   "hacim_orani": 0.78,
    "uyan": [
     "trend"
    ]
   },
   {
    "sembol": "PGSUS",
-   "fiyat": 163.7,
-   "gunluk_degisim": -0.91,
+   "fiyat": 163.2,
+   "gunluk_degisim": -1.21,
    "rsi": 60.2,
    "hacim_orani": 1.33,
    "uyan": [
@@ -349,11 +339,11 @@
    ]
   },
   {
-   "sembol": "THYAO",
-   "fiyat": 337.0,
-   "gunluk_degisim": -0.96,
-   "rsi": 64.3,
-   "hacim_orani": 0.78,
+   "sembol": "TOASO",
+   "fiyat": 286.75,
+   "gunluk_degisim": -1.38,
+   "rsi": 68.1,
+   "hacim_orani": 0.37,
    "uyan": [
     "trend"
    ]
