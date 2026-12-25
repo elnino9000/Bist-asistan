@@ -6,15 +6,8 @@
    "islemler": []
   },
   "geri_donus": {
-   "nakit": 56.36851604007643,
+   "nakit": 1593.5059761200791,
    "pozisyonlar": {
-    "ISGYO": {
-     "adet": 1244,
-     "giris": 16.056039999999996,
-     "tepe": 16.9,
-     "zaman": "2026-12-15 10:03",
-     "puan": 12.48
-    },
     "AKBNK": {
      "adet": 337,
      "giris": 55.905849999999994,
@@ -39,9 +32,16 @@
     "TBORG": {
      "adet": 158,
      "giris": 99.74964999999999,
-     "tepe": 100.7,
+     "tepe": 101.2,
      "zaman": "2026-12-23 16:18",
      "puan": 13.52
+    },
+    "ARCLK": {
+     "adet": 360,
+     "giris": 55.40535,
+     "tepe": 55.40535,
+     "zaman": "2026-12-25 16:17",
+     "puan": 15.8
     }
    },
    "islemler": [
@@ -154,6 +154,17 @@
      "kar": 1037.4,
      "kar_yuzde": 7.92,
      "neden": "hedef kar"
+    },
+    {
+     "sembol": "ISGYO",
+     "adet": 1244,
+     "giris": 16.06,
+     "cikis": 17.3,
+     "giris_zaman": "2026-12-15 10:03",
+     "cikis_zaman": "2026-12-25 16:17",
+     "kar": 1529.3,
+     "kar_yuzde": 7.66,
+     "neden": "sure doldu"
     }
    ]
   },
