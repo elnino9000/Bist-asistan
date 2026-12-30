@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-30 17:44",
+ "guncelleme": "2026-12-30 17:55",
  "seans_acik": true,
  "veri_notu": "Fiyatlar ucretsiz kaynaktan, genelde ~15 dk gecikmeli. Sanal para, gercek islem degil.",
  "taranan": 151,
  "rejim": {
   "ok": true,
-  "endeks": 11501.3,
+  "endeks": 11500.2,
   "sma50": 11154.4,
-  "gunluk_degisim": 0.22,
+  "gunluk_degisim": 0.21,
   "not": "Endeks 50 gunluk ortalamanin ustunde"
  },
  "stratejiler": [
@@ -17,9 +17,9 @@
    "zarar_kes_yuzde": 6.0,
    "baslangic": 100000.0,
    "nakit": 621.84,
-   "toplam": 99993.89,
-   "kar": -6.11,
-   "kar_yuzde": -0.01,
+   "toplam": 99671.64,
+   "kar": -328.36,
+   "kar_yuzde": -0.33,
    "islem_sayisi": 0,
    "kazanma_orani": null,
    "acik": [
@@ -35,24 +35,24 @@
      "sembol": "MPARK",
      "adet": 43,
      "giris": 456.21,
-     "fiyat": 461.25,
-     "kar_yuzde": 1.11,
+     "fiyat": 460.25,
+     "kar_yuzde": 0.89,
      "zaman": "2026-12-29 17:43"
     },
     {
      "sembol": "THYAO",
      "adet": 59,
      "giris": 337.09,
-     "fiyat": 341.75,
-     "kar_yuzde": 1.38,
+     "fiyat": 342.0,
+     "kar_yuzde": 1.46,
      "zaman": "2026-12-29 17:43"
     },
     {
      "sembol": "BRSAN",
      "adet": 28,
      "giris": 712.21,
-     "fiyat": 693.0,
-     "kar_yuzde": -2.7,
+     "fiyat": 682.5,
+     "kar_yuzde": -4.17,
      "zaman": "2026-12-29 17:43"
     },
     {
@@ -72,9 +72,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 81.32,
-   "toplam": 98601.08,
-   "kar": -1398.92,
-   "kar_yuzde": -1.4,
+   "toplam": 98500.3,
+   "kar": -1499.7,
+   "kar_yuzde": -1.5,
    "islem_sayisi": 13,
    "kazanma_orani": 38.5,
    "acik": [
@@ -82,8 +82,8 @@
      "sembol": "TSKB",
      "adet": 2339,
      "giris": 8.54,
-     "fiyat": 8.97,
-     "kar_yuzde": 5.05,
+     "fiyat": 8.95,
+     "kar_yuzde": 4.82,
      "zaman": "2026-12-23 16:18"
     },
     {
@@ -98,8 +98,8 @@
      "sembol": "ARCLK",
      "adet": 360,
      "giris": 55.41,
-     "fiyat": 57.55,
-     "kar_yuzde": 3.87,
+     "fiyat": 57.4,
+     "kar_yuzde": 3.6,
      "zaman": "2026-12-25 16:17"
     },
     {
@@ -271,9 +271,9 @@
    "zarar_kes_yuzde": 5.0,
    "baslangic": 100000.0,
    "nakit": 19194.11,
-   "toplam": 99405.95,
-   "kar": -594.05,
-   "kar_yuzde": -0.59,
+   "toplam": 99711.27,
+   "kar": -288.73,
+   "kar_yuzde": -0.29,
    "islem_sayisi": 1,
    "kazanma_orani": 0.0,
    "acik": [
@@ -281,32 +281,32 @@
      "sembol": "ASELS",
      "adet": 50,
      "giris": 392.64,
-     "fiyat": 397.0,
-     "kar_yuzde": 1.11,
+     "fiyat": 396.5,
+     "kar_yuzde": 0.98,
      "zaman": "2026-12-29 17:43"
     },
     {
      "sembol": "TOASO",
      "adet": 67,
      "giris": 297.05,
-     "fiyat": 301.0,
-     "kar_yuzde": 1.33,
+     "fiyat": 300.5,
+     "kar_yuzde": 1.16,
      "zaman": "2026-12-29 17:43"
     },
     {
      "sembol": "DOHOL",
      "adet": 1051,
      "giris": 19.0,
-     "fiyat": 19.18,
-     "kar_yuzde": 0.95,
+     "fiyat": 19.2,
+     "kar_yuzde": 1.06,
      "zaman": "2026-12-29 17:53"
     },
     {
      "sembol": "KRONT",
      "adet": 857,
      "giris": 23.3,
-     "fiyat": 23.38,
-     "kar_yuzde": 0.33,
+     "fiyat": 23.78,
+     "kar_yuzde": 2.05,
      "zaman": "2026-12-30 16:50"
     }
    ],
@@ -328,8 +328,8 @@
  "tarama": [
   {
    "sembol": "KRONT",
-   "fiyat": 23.38,
-   "gunluk_degisim": 4.47,
+   "fiyat": 23.78,
+   "gunluk_degisim": 6.26,
    "rsi": 72.8,
    "hacim_orani": 1.12,
    "uyan": [
@@ -338,8 +338,8 @@
   },
   {
    "sembol": "THYAO",
-   "fiyat": 341.75,
-   "gunluk_degisim": 1.71,
+   "fiyat": 342.0,
+   "gunluk_degisim": 1.79,
    "rsi": 59.3,
    "hacim_orani": 1.04,
    "uyan": [
@@ -347,19 +347,9 @@
    ]
   },
   {
-   "sembol": "TOASO",
-   "fiyat": 301.0,
-   "gunluk_degisim": 1.26,
-   "rsi": 69.4,
-   "hacim_orani": 0.75,
-   "uyan": [
-    "kirilim"
-   ]
-  },
-  {
    "sembol": "DOHOL",
-   "fiyat": 19.18,
-   "gunluk_degisim": 1.21,
+   "fiyat": 19.2,
+   "gunluk_degisim": 1.32,
    "rsi": 71.5,
    "hacim_orani": 0.99,
    "uyan": [
@@ -367,9 +357,19 @@
    ]
   },
   {
+   "sembol": "TOASO",
+   "fiyat": 300.5,
+   "gunluk_degisim": 1.09,
+   "rsi": 69.4,
+   "hacim_orani": 0.75,
+   "uyan": [
+    "kirilim"
+   ]
+  },
+  {
    "sembol": "MPARK",
-   "fiyat": 461.25,
-   "gunluk_degisim": 0.33,
+   "fiyat": 460.25,
+   "gunluk_degisim": 0.11,
    "rsi": 62.3,
    "hacim_orani": 1.31,
    "uyan": [
@@ -398,8 +398,8 @@
   },
   {
    "sembol": "BRSAN",
-   "fiyat": 693.0,
-   "gunluk_degisim": -3.28,
+   "fiyat": 682.5,
+   "gunluk_degisim": -4.75,
    "rsi": 64.2,
    "hacim_orani": 1.68,
    "uyan": [
